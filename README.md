@@ -12,7 +12,7 @@ Innovative safety inspection tool designed to streamline and enhance safety prot
 3. Run the app
 
 ## Built With
-Python, Streamlit, SQlit, JSON, Pandas
+Python, Streamlit, SQLite, JSON, Pandas
 
 ## About
 Made by Ma. Nikki, Civil Engineering student, as a Computer Programming project.
